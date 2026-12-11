@@ -37,10 +37,10 @@
     ]
   },
   "dependencies": {
-    "@docusaurus/core": "^3.0.0",
-    "@docusaurus/mdx-loader": "^3.0.0",
-    "@docusaurus/plugin-client-redirects": "^3.0.0",
-    "@docusaurus/preset-classic": "^3.0.0",
+    "@docusaurus/core": "^3.10.2",
+    "@docusaurus/mdx-loader": "^3.10.2",
+    "@docusaurus/plugin-client-redirects": "^3.10.2",
+    "@docusaurus/preset-classic": "^3.10.2",
     "@ionic-internal/ionic-ds": "^7.0.0",
     "@mdx-js/react": "^3.0.0",
     "@prismicio/client": "^6.4.2",
@@ -67,7 +67,7 @@
     "@docusaurus/tsconfig": "^3.0.0",
     "@ionic/prettier-config": "^3.0.0",
     "@types/react": "^18.2.29",
-    "cspell": "^6.31.3",
+    "cspell": "^10.7.0",
     "html-loader": "^3.1.0",
     "hygen": "^6.2.11",
     "prettier": "^2.8.8",
